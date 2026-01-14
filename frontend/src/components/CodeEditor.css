@@ -1,0 +1,55 @@
+.code-editor-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--bg-elevated);
+}
+
+.editor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md) var(--spacing-lg);
+    background: var(--bg-tertiary);
+    border-bottom: 1px solid var(--bg-elevated);
+}
+
+.editor-title {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.editor-icon {
+    font-size: 1.25rem;
+}
+
+.language-badge {
+    font-size: var(--font-size-xs);
+    color: var(--accent-primary);
+    background: rgba(99, 102, 241, 0.1);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.editor-wrapper {
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Monaco Editor theme overrides */
+.monaco-editor {
+    background-color: var(--bg-secondary) !important;
+}
+
+.monaco-editor .margin {
+    background-color: var(--bg-secondary) !important;
+}
